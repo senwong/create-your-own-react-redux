@@ -4,7 +4,9 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "start": "parcel src/index.html"
+    "dev": "vite src",
+    "build": "vite build src --outDir ../dist --emptyOutDir --base ./",
+    "start": "vite src"
   },
   "dependencies": {
     "react": "^16.13.1",
@@ -14,7 +16,10 @@
   },
   "devDependencies": {
     "@types/react": "^16.9.41",
-    "parcel-bundler": "^1.12.4",
-    "typescript": "^3.9.5"
+    "typescript": "^3.9.5",
+    "vite": "8.4.2"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   }
 }
